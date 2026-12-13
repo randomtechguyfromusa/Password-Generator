@@ -1,0 +1,16 @@
+# 🔐 Password Generator
+
+A simple Python password generator.
+
+### Features
+- 20-character passwords
+- Random letters (uppercase and lowercase)
+- Numbers
+- Special symbols
+- Generate new passwords whenever you want
+
+### Language
+Python 3
+
+### Usage
+Run `galactic_password_generator.py` using Python.
